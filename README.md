@@ -130,9 +130,8 @@ curl -X POST https://your-app.onrender.com/menu/query \
 ├── models.py         # SQLAlchemy: Order, TelegramSession, MenuDoc, QueryLog
 ├── rag.py            # ChromaDB RAG engine for menu Q&A
 ├── telegram_bot.py   # Full Telegram ordering bot with cart + checkout
-├── render.yaml       # Render deployment config
 ├── requirements.txt
-└── .env.example
+└── .env
 ```
 
 ## Environment Variables
